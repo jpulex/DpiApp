@@ -1,0 +1,18 @@
+﻿@page
+@model CapturarDpi_.Pages.Dpi.CrearModel
+
+<h2>Captura DPI</h2>
+
+<form method="post" enctype="multipart/form-data">
+    <input asp-for="Form.Dpi" placeholder="DPI" /><br />
+    <input asp-for="Form.Nombres" placeholder="Nombres" /><br />
+    <input asp-for="Form.Apellidos" placeholder="Apellidos" /><br />
+    <input asp-for="Form.FechaNacimiento" type="date" /><br />
+    <input asp-for="Form.Direccion" placeholder="Dirección" /><br />
+
+    <input type="file" asp-for="Foto" accept="image/*" /><br />
+
+    <button type="submit">Guardar</button>
+</form>
+
+<p>@Model.Mensaje</p>
